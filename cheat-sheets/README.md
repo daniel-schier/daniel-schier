@@ -16,6 +16,7 @@ Omit sections that do not apply and add topic-specific sections when needed.
 
 - [Docker volumes](docker-volumes.md): local and network storage for containers.
 - [Gitleaks](gitleaks.md): find secrets in files and Git history.
+- [mise](mise.md): manage development tools, environments, and tasks.
 - [Nmap](nmap.md): discover hosts, ports, and services.
 - [Nuclei](nuclei.md): scan for vulnerabilities using templates.
 - [OSV-Scanner](osv-scanner.md): check dependencies for known vulnerabilities.
