@@ -29,6 +29,11 @@ technologies I work with include:
 - Platforms: Amazon Web Services (AWS) and Sliplane
 - Version control: Git
 
+## Personal projects
+
+My [dotfiles repository](https://github.com/daniel-schier/dotfiles) contains my
+macOS configuration, managed with GNU Stow.
+
 ## Cozy Badger
 
 I run [Cozy Badger](https://www.cozybadger.de/) as my self-employed business. I
@@ -41,15 +46,11 @@ You can find my work for Cozy Badger in the
 [Peep](https://github.com/cozybadgerde/peep), a system information tool for the
 terminal.
 
-## Presentations
+## Publications and resources
 
-I've spoken about topics including Ansible, DevOps, Linux, and the Internet of
-Things. This repository is also a home for material from my
-[Presentations](presentations/)
-
-## Cheat sheets
-
-I also share [cheat sheets](cheat-sheets/) for quick reference.
+- [Presentations](presentations/): Material from talks about Ansible, DevOps,
+  Linux, and the Internet of Things.
+- [Cheat sheets](cheat-sheets/): Quick references I share.
 
 ## Contact
 
