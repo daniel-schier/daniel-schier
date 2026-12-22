@@ -4,19 +4,12 @@ I'm an open-source engineer, security enthusiast, network nerd, and automation
 ambassador. I enjoy learning about all things development and operations, and
 sharing what I learn with others.
 
-Away from the keyboard, I like meditation, movies, cookies, cats, and penguins.
+## Outside work
 
-## Cozy Badger
-
-I work on [Cozy Badger](https://www.cozybadger.de/), where I build open-source
-software for small businesses and solopreneurs. The goal is to make useful tools
-that people can use without needing ongoing technical assistance.
-
-You can find my work for Cozy Badger in the
-[Cozy Badger GitHub organization](https://github.com/cozybadgerde/). It includes
-[Cress](https://github.com/cozybadgerde/cress), a static site
-generator, and [Peep](https://github.com/cozybadgerde/peep), a system
-information tool for the terminal.
+I cook, read a lot, and enjoy street photography. I play chess at
+[chess.com/daniel-schier](https://chess.com/daniel-schier). Cats and penguins
+are still my favorite animals. I also like meditation, trash movies, and
+cookies.
 
 ## What I like working on
 
@@ -36,6 +29,18 @@ technologies I work with include:
 - Platforms: Amazon Web Services (AWS) and Sliplane
 - Version control: Git
 
+## Cozy Badger
+
+I run [Cozy Badger](https://www.cozybadger.de/) as my self-employed business. I
+build open-source software for small businesses and solopreneurs, with a focus
+on useful tools people can use without ongoing technical assistance.
+
+You can find my work for Cozy Badger in the
+[Cozy Badger GitHub organization](https://github.com/cozybadgerde/). It includes
+[Cress](https://github.com/cozybadgerde/cress), a static site generator, and
+[Peep](https://github.com/cozybadgerde/peep), a system information tool for the
+terminal.
+
 ## Presentations
 
 I've spoken about topics including Ansible, DevOps, Linux, and the Internet of
@@ -46,10 +51,15 @@ Things. This repository is also a home for material from my
 
 I also share [cheat sheets](cheat-sheets/) for quick reference.
 
-## Connect
+## Contact
 
-For business inquiries, reach me through the
-[Cozy Badger contact page](https://www.cozybadger.de/contact/).
+For personal contact, email me at
+[dschier@while-true-do.io](mailto:dschier@while-true-do.io) or find me on
+[LinkedIn](https://www.linkedin.com/in/daniel-schier/).
+
+For Cozy Badger inquiries, use the
+[Cozy Badger contact page](https://cozybadger.de/contact/) or find Cozy Badger
+on [LinkedIn](https://www.linkedin.com/company/cozybadgerde/).
 
 ## Supporting projects
 
